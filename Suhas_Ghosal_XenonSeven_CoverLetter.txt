@@ -1,0 +1,20 @@
+Hi Above and Beyond Talent team,
+
+I'm writing to apply for the Lead Software Engineer (IC3) role posted on Reddit. I'm a Python and AWS-heavy backend engineer with two years of production experience building data-driven, integration-heavy systems with strong policy-engine and API-orchestration work, and the JD reads like a tight fit for the technical surface even if my career stage is earlier than the listed band.
+
+Highlights mapped to your requirements:
+
+Python + SQL + Data: Built ETL pipelines and analytical reporting in Python (Pandas, Airflow, FastAPI) over PostgreSQL with automated data-quality checks on ingestion and downstream calculations.
+AWS depth: Shipped microservices on Lambda, API Gateway, DynamoDB, RDS, S3, SQS, Step Functions, ECS, and EKS, including event-driven flows and serverless integrations.
+GraphQL + REST + Integration: Designed REST and GraphQL APIs with federated schema patterns for internal and external integrations, plus orchestration via Step Functions and queue-based workers.
+Consumer-finance proximity: Built Invox (https://invox-solana.vercel.app/), an on-chain corporate-invoice and policy-engine reimbursement platform with auto-approval rules and audit trails; contributed rate-limiting and auth logic to Paystell, a Stellar-based payments backend. Closest analogs I have to the consumer-loans, servicing, and collections domain this role centers on.
+Process and tooling: Jenkins, GitLab CI/CD, Jira, Confluence, code reviews, Agile and Scrum.
+Two upfront caveats so I don't waste your time: I'm based in India and not US work-authorized, and my experience is two years rather than the listed five-to-seven. If those are dealbreakers, I completely understand. If there's flexibility on either (contractor arrangement, future US-authorized openings, or a junior-IC version of the same scope), I'd love to be considered.
+
+Resume attached. Available to start immediately and can overlap US time zones.
+
+Best,
+Suhas Ghosal
+suhas.ghosal2002@gmail.com
+github.com/suhas-sensei
+

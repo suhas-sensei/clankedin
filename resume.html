@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Suhas Ghosal Resume</title>
+<style>
+  @page {
+    size: Letter;
+    margin: 0.5in 0.55in;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Liberation Serif', 'Cambria', 'Georgia', 'Times New Roman', serif;
+    font-size: 10.5pt;
+    line-height: 1.25;
+    color: #000;
+  }
+  a { color: #0b5394; text-decoration: underline; }
+
+  .header {
+    position: relative;
+    margin-bottom: 4pt;
+  }
+  .name {
+    font-size: 22pt;
+    font-weight: bold;
+    letter-spacing: 0.3pt;
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20pt;
+    row-gap: 1pt;
+    font-size: 10pt;
+    margin-top: 2pt;
+  }
+  .contact-grid .right { text-align: right; }
+
+  .section {
+    margin-top: 8pt;
+  }
+  .section-title {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 11pt;
+    letter-spacing: 0.4pt;
+    border-bottom: 1pt solid #000;
+    padding: 1pt 0 1pt 6pt;
+    margin-bottom: 4pt;
+  }
+
+  .entry {
+    margin-bottom: 6pt;
+  }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .left-bold { font-weight: bold; }
+  .right-plain { font-weight: normal; }
+  .left-italic { font-style: italic; }
+  .right-italic { font-style: italic; }
+
+  ul {
+    margin: 2pt 0 4pt 0;
+    padding-left: 18pt;
+  }
+  li {
+    margin-bottom: 2pt;
+    text-align: justify;
+  }
+  li b, li strong { font-weight: bold; }
+
+  .skills-line {
+    margin: 1.5pt 0;
+  }
+  .skills-label {
+    font-weight: bold;
+    display: inline-block;
+    min-width: 82pt;
+  }
+
+  .edu-course {
+    font-style: italic;
+    font-size: 10pt;
+  }
+  .project-title { font-weight: bold; }
+  .project-tech { font-style: italic; font-size: 10pt; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="name">Suhas Ghosal</div>
+  <div class="contact-grid">
+    <div>Portfolio: <a href="#">Portfolio Link</a></div>
+    <div class="right">Email: suhas.ghosal2002@gmail.com</div>
+    <div>Github: <a href="https://github.com/suhas-sensei">github.com/suhas-sensei</a></div>
+    <div class="right"></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Education</div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="left-bold">Army Public School, Barrackpore</div>
+      <div class="right-plain">Kolkata, India</div>
+    </div>
+    <div class="row">
+      <div class="left-italic">AISSE - 94.4%  AISSCE - 87.8%</div>
+      <div class="right-italic">April 2009 - April 2021</div>
+    </div>
+    <div class="edu-course"><b>Courses:</b> Debate, Electronic circuits, Python, MySQL, HTML, Basic data structures.</div>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="left-bold">Heritage Institute of Technology, Kolkata</div>
+      <div class="right-plain">Kolkata, India</div>
+    </div>
+    <div class="row">
+      <div class="left-italic">Bachelor of Technology - Electrical Engineering</div>
+      <div class="right-italic">October 2022 - Present</div>
+    </div>
+    <div class="edu-course"><b>Courses:</b> Power Systems, Data Structures, Assembly Code, Machine Learning, RDBMS, Control Systems.</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Skills Summary</div>
+  <div class="skills-line"><span class="skills-label">Languages:</span> Python, Typescript, Javascript, Java, SQL, Solidity, Cairo, HTML, CSS, TailwindCSS.</div>
+  <div class="skills-line"><span class="skills-label">Frameworks:</span> FastAPI, Django, Flask, Node.js, Express.js, NestJS, Spring Boot, GraphQL, Apollo Router, Pydantic, SQLAlchemy, Pandas, NumPy, Airflow, JEST.</div>
+  <div class="skills-line"><span class="skills-label">Tools:</span> Git, GitHub, GitLab, Jenkins, Docker, Kubernetes, MuleSoft, Jira, Confluence, Postman, REST, PostgreSQL, Redshift, Snowflake, DynamoDB, MySQL, MongoDB, Redis, Apache Kafka, OpenSearch, Prometheus, Grafana, Cursor, Claude Code, VSCode.</div>
+  <div class="skills-line"><span class="skills-label">Platforms:</span> AWS (Lambda, API Gateway, EKS, ECS, RDS, DynamoDB, VPC, S3, CloudFront, EC2, SNS, SQS, Kinesis, ActiveMQ, Step Functions, OpenSearch), GCP, Azure, Linux, Web, Windows.</div>
+</div>
+
+<div class="section">
+  <div class="section-title">Experience</div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="left-bold">Freelance</div>
+      <div class="right-plain">Remote</div>
+    </div>
+    <div class="row">
+      <div class="left-italic">Backend Engineer and Full-Stack Developer</div>
+      <div class="right-italic">February 2023 - November 2024</div>
+    </div>
+    <ul>
+      <li><b>Backend Microservices, REST and GraphQL APIs:</b> Built and shipped 20+ production backend services and REST plus GraphQL APIs end to end using Python (FastAPI, Django) and Node.js (NestJS, Express.js), including federated GraphQL gateways and policy-engine-driven workflow orchestration for platforms serving 50K to 300K+ monthly active users.</li>
+      <li><b>AWS Infrastructure and Data Pipelines:</b> Deployed services on AWS using Lambda, API Gateway, ECS, EKS, RDS, DynamoDB, S3, SNS, SQS, Kinesis, and Step Functions, built ETL and ingestion pipelines into PostgreSQL, Redshift, and Snowflake with automated data-quality checks (completeness, freshness, schema drift), and exposed analytical reports for stakeholder-facing insights.</li>
+      <li><b>CI/CD, Code Quality and Cross-Functional Delivery:</b> Owned Jenkins and GitLab CI/CD pipelines with Docker builds, code reviews, and Agile/Scrum cadence in Jira and Confluence, partnered with cross-functional teams to translate business requirements into clean, maintainable, testable code, and used Cursor and Claude Code as first-class tools to compress backlog throughput.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="left-bold">OneRare</div>
+      <div class="right-plain">Remote</div>
+    </div>
+    <div class="row">
+      <div class="left-italic">Community Intern</div>
+      <div class="right-italic">March 2024 - October 2024</div>
+    </div>
+    <ul>
+      <li><b>Community Champion:</b> Engage audiences on social media, fostering connections through OneRare games and leaderboard activities.</li>
+      <li><b>Web3 Content Expert:</b> Create and share curated videos and tweets that educate and excite the community about Web3, blockchain, crypto, NFTs, and gaming.</li>
+      <li><b>Remote Communicator:</b> Collaborate effectively with the team through clear written and verbal communication within a remote setting.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="left-bold">OnlyDust - Starknet Ecosystem</div>
+      <div class="right-plain">Remote</div>
+    </div>
+    <div class="row">
+      <div class="left-italic">OpenSource Contribution</div>
+      <div class="right-italic">October 2024 - April 2025</div>
+    </div>
+    <ul>
+      <li><b>Starknet &amp; ZK Ecosystems:</b> Fixed compilation issues in starknet-id and implemented a zk-proof verifier in L2 Cairo contract for ZeroXbridge, enabling secure mint verification in a privacy-preserving cross-chain environment.</li>
+      <li><b>NFT Standards &amp; Innovation:</b> Designed a prototype for ERC-5585 authorization in the Flex NFT Marketplace, introducing commercial rights abstraction from NFT ownership to unlock advanced licensing models.</li>
+      <li><b>Web3 Infra &amp; Payments:</b> Integrated Moonpay into a Trustless Work escrow PoC, enabling fiat-to-crypto on-ramping for Stellar-based escrow flows, initiated NFT selection contracts using ordinals in BSV Bitcoin wallet contracts; contributed rate-limiting logic for auth endpoints in Paystell payments backend to improve API security and transaction reliability.</li>
+      <li><b>Dev Tooling &amp; UX:</b> Authored documentation on mainnet-fork development for Scaffold-Stark and built a faucet frontend for Hyle AMM using NextJS, enhancing onboarding experience for testnet users.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="left-bold">Starknet Outpost - Blockooms</div>
+      <div class="right-plain">Pune, India</div>
+    </div>
+    <div class="row">
+      <div class="left-italic">Starknet Grant Project</div>
+      <div class="right-italic">July 2025 - September 2025</div>
+    </div>
+    <ul>
+      <li><b>Fully onchain FPS game</b> - An FPS game run entirely on the starknet blockchain, using the cairo language native to starknet that verifies every transaction with a proof.</li>
+      <li><b>Seed Grant Recipient</b> - Recipients of $3000 seed raise at demo day in sept 2025 organised by Starknet India.</li>
+      <li><b>Features</b> - Famous creepypasta Backrooms based lore that used turn based mechanics morphed into movements and actions that questioned your ability to escape the rooms.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Projects</div>
+
+  <div class="entry">
+    <div><span class="project-title">Invox – ZK-Powered Reimbursement and Policy-Driven Payment Platform (NextJS):</span> (SAAS project) A blockchain-based reimbursement system where finance teams connect Gmail, and invoices from vendors are auto-scanned and verified using ZK-Email DKIM proofs, submitted on-chain through a configurable policy engine that auto-approves under-threshold claims and writes tamper-evident audit trails for downstream compliance and reporting. Admins approve/reject via a dashboard and batch-pay employees in their preferred token with receipt NFTs minted as proof of payment. <a href="https://invox-solana.vercel.app/">Link</a></div>
+    <div class="project-tech"><b>Tech:</b> NextJS, Solana (Anchor), ZK-Email SDK, MagicBlock Ephemeral Rollups, Jupiter Aggregator, Gmail OAuth2, TailwindCSS. (April '26)</div>
+  </div>
+
+  <div class="entry">
+    <div><span class="project-title">Rez - AI-powered perpetual trading agent (Hyperliquid, Monad):</span> An autonomous trading platform where users deploy personalized AI agents that trade perpetual futures across multiple DEXs on their behalf, powered by neuro-symbolic reasoning (Hurst Exponent + LLM + Kelly Criterion) for risk-adjusted position sizing, along eip signing and embedded features. <a href="https://rezlabs.org/">Link</a></div>
+    <div class="project-tech"><b>Tech:</b> NextJS, Privy, ethers.js, Hyperliquid SDK, Python, Tailwind, TypeScript. (Feb '26)</div>
+  </div>
+
+  <div class="entry">
+    <div><span class="project-title">LedgerCore – Consumer-Finance Backend Platform with API-Led Connectivity (Python, AWS, GraphQL):</span> A backend platform for a consumer-loan, servicing, and collections workflow, featuring Python (FastAPI) and Java (Spring Boot) microservices on AWS EKS and ECS for loan origination, servicing schedules, collections triage, and customer-account journals, ingesting from third-party bureaus and lender systems through MuleSoft and webhook adapters. Exposes a federated GraphQL gateway via Apollo Router unifying System, Process, and Experience APIs over PostgreSQL transactional stores, Redshift and Snowflake analytical warehouses, and DynamoDB for hot session state. Streams loan-event flows via SNS, SQS, Kinesis, and Step Functions for orchestration with retry and DLQ patterns, runs automated data-quality checks on ingestion (completeness, freshness, schema drift) with stakeholder-facing analytical reports, and deploys through Jenkins and GitLab CI/CD with Jira and Confluence change management.</div>
+    <div class="project-tech"><b>Tech:</b> Python, FastAPI, Java, Spring Boot, GraphQL, Apollo Router, MuleSoft, AWS (Lambda, API Gateway, EKS, ECS, RDS, DynamoDB, S3, SNS, SQS, Kinesis, Step Functions, OpenSearch, CloudFront), PostgreSQL, Redshift, Snowflake, Jenkins, GitLab CI/CD, Jira, Confluence. (Sept '25)</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Extra Curricular Activities</div>
+  <ul>
+    <li>Received 1st and 3rd in school essay competition in 7th and 8th grade.</li>
+    <li>Top 30 of 120 teams in intra-college Smart India Hackathon '23 and '24.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <div class="section-title">Volunteer Experience</div>
+  <div class="entry">
+    <div class="row">
+      <div class="left-bold">School debate team member</div>
+      <div class="right-plain">Kolkata, India</div>
+    </div>
+    <div class="row">
+      <div class="left-italic">Took part in various inter school debates, representing APS BKP.</div>
+      <div class="right-italic">November 2018 - January 2019</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
