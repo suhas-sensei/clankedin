@@ -43,86 +43,11 @@ pdftoppm -r 140 -png resume.pdf preview
 - `cover_letter_*.html`: cover letters for specific targets, rendered the same way.
 - `Suhas_Ghosal_<Company>_<Role>.pdf`: output artifacts, one per target.
 - `Suhas_Ghosal_XenonSeven_CoverLetter.txt`: scratch pad for in-progress DM drafts.
-- `freelance_forhire_*.csv`: Reddit scraper output.
+
 - `HANDOFF.md`: this file.
 
 ---
 
-## The Reddit scraper
-
-For pulling r/forhire-style posts as a hit list:
-
-```python
-import time, urllib.request, urllib.parse, json, csv
-from datetime import datetime, timedelta, timezone
-
-SUB = "freelance_forhire"   # or "forhire"
-DAYS = 30
-UA = "python:jobscout:0.1 (by u/suhas-sensei)"
-cutoff = datetime.now(timezone.utc) - timedelta(days=DAYS)
-
-def get(path, params):
-    url = f"https://www.reddit.com{path}?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())["data"]
-
-def paginate(path, base_params, max_pages=15):
-    out, after = [], None
-    for _ in range(max_pages):
-        params = dict(base_params); params["limit"] = 100
-        if after: params["after"] = after
-        data = get(path, params)
-        children = data.get("children", [])
-        if not children: break
-        out.extend(c["data"] for c in children)
-        after = data.get("after")
-        if not after: break
-        time.sleep(1.2)
-    return out
-
-# Reddit caps listing pagination at ~1000 posts. To get more coverage,
-# union multiple endpoints and dedupe by post id.
-sources = [
-    (f"/r/{SUB}/new.json", {}),
-    (f"/r/{SUB}/top.json", {"t": "week"}),
-    (f"/r/{SUB}/top.json", {"t": "month"}),
-    (f"/r/{SUB}/hot.json", {}),
-    (f"/r/{SUB}/search.json", {"q": 'flair_name:"Hiring"', "restrict_sr": "on", "sort": "new", "t": "month"}),
-    (f"/r/{SUB}/search.json", {"q": 'flair_name:"Hiring"', "restrict_sr": "on", "sort": "top", "t": "month"}),
-    (f"/r/{SUB}/search.json", {"q": "[Hiring]", "restrict_sr": "on", "sort": "new", "t": "month"}),
-]
-
-seen, posts = set(), []
-for path, params in sources:
-    for p in paginate(path, params):
-        if p["id"] in seen: continue
-        seen.add(p["id"])
-        created = datetime.fromtimestamp(p["created_utc"], timezone.utc)
-        if created < cutoff: continue
-        flair = (p.get("link_flair_text") or "").lower()
-        title = p.get("title", "")
-        if flair != "hiring" and not title.lower().startswith("[hiring]"):
-            continue
-        posts.append({
-            "created": created.isoformat(),
-            "flair": p.get("link_flair_text") or "",
-            "title": title,
-            "author": "u/" + p.get("author", "[deleted]"),
-            "link": "https://reddit.com" + p["permalink"],
-        })
-
-posts.sort(key=lambda x: x["created"], reverse=True)
-with open(f"{SUB}_hiring_{DAYS}d.csv", "w", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=["created","flair","title","author","link"])
-    w.writeheader()
-    for p in posts: w.writerow(p)
-print(f"{len(posts)} hiring posts saved")
-```
-
-PullPush is unusable as of mid-2026 (their archive is ~12 months stale). Stick with the official Reddit JSON API + multi-source dedupe.
-
----
 
 ## The workflow, per target
 
@@ -134,7 +59,7 @@ For a regular company JD (e.g. Founder's Office at a D2C brand, or a SWE role):
 4. **Generate a preview** with `pdftoppm` and visually check it looks right.
 5. **Write the cold DM / cover letter** following the **Cold DM Playbook** below.
 
-For a Reddit r/forhire-style post: usually skip the resume tailoring (waste of effort for small gigs) and just write the Reddit DM following its specific style rules.
+
 
 ---
 
@@ -215,7 +140,6 @@ Hard rule: never invent skills. If a bent version feels forced, revert to the ba
 
 ---
 
-## Reddit cold-DM style (different from Soham-style)
 
 For r/forhire and r/freelance_forhire posts:
 
@@ -223,7 +147,7 @@ For r/forhire and r/freelance_forhire posts:
 - **Do NOT open with a tech-stack token.** Leading with "next.js, supabase, ..." reads as recruiter-spam keyword cloud. Open with a **verb or practice statement** instead: "been running claude code first-class for the last year on python fastapi backends with strict TDD..." or "shipped two production fastapi backends in...".
 - **Never use plus signs** for joining tech. Use commas or "and".
 - **Never paste product URLs** (rezlabs.org, invox-solana.vercel.app, etc.). Describe in one phrase and offer GitHub as the proof handle: `github at suhas-sensei has the code`.
-- **Lowercase, 2-3 short sentences max.** Reddit voice, not corporate.
+
 - **No em dashes** (per the global em-dash rule).
 
 ---
@@ -248,7 +172,7 @@ Files:
 - `feedback_short_background_paragraph.md`
 - `feedback_cold_dm_tldr_format.md`
 - `feedback_target_flavor_distribution.md`
-- `feedback_reddit_cold_dm_style.md`
+
 
 ---
 
