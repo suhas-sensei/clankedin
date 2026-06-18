@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(fc-list)",
+      "Bash(rm -f preview-*.png)",
+      "Bash(google-chrome --headless --disable-gpu --no-sandbox --no-pdf-header-footer --print-to-pdf=resume.pdf resume.html)",
+      "Bash(pdftoppm -r 140 -png resume.pdf preview)",
+      "Bash(ls -la *.pdf)"
+    ],
+    "additionalDirectories": [
+      "/home/sensei/projects/job-applier"
+    ]
+  }
+}

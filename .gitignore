@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+data/
+output/*
+!output/.gitkeep
+!output/application_pack_5/
+!output/application_pack_5/**
+resume/*
+!resume/.gitkeep
+!resume/root_resume_base.html
+.DS_Store
+node_modules/
+
+# Old mentor Reddit scrape artifacts
+clankedin/forhire_month.tsv
+clankedin/freelance_forhire_*.csv

@@ -1,0 +1,46 @@
+services:
+  browser:
+    image: selenium/standalone-chrome:4
+    shm_size: "2gb"
+    environment:
+      SE_NODE_MAX_SESSIONS: "1"
+      SE_NODE_OVERRIDE_MAX_SESSIONS: "true"
+      SE_NODE_SESSION_TIMEOUT: "3600"
+      SE_SCREEN_WIDTH: "1440"
+      SE_SCREEN_HEIGHT: "1000"
+      SE_VNC_PASSWORD: "linkedin"
+    ports:
+      - "4444:4444"
+      - "7900:7900"
+    volumes:
+      - ./data/chrome-profile:/home/seluser/chrome-profile
+
+  rubric:
+    build:
+      context: .
+      dockerfile: docker/rubric.Dockerfile
+    environment:
+      PORT: "5050"
+    ports:
+      - "5050:5050"
+    volumes:
+      - ./rubric/workflows.json:/rubric/templates/flows/data/workflows.json:ro
+      - ./rubric/workflows:/rubric/templates/flows/workflows:ro
+
+  runner:
+    build:
+      context: .
+      dockerfile: docker/runner.Dockerfile
+    depends_on:
+      - browser
+      - rubric
+    environment:
+      SELENIUM_REMOTE_URL: http://browser:4444/wd/hub
+      LINKEDIN_PROFILE_DIR: /home/seluser/chrome-profile
+      RUBRIC_EVENTS_URL: http://rubric:5050/api/workflow-events
+      HERMES_HOOK_CMD: ${HERMES_HOOK_CMD:-}
+    volumes:
+      - ./config:/app/config:ro
+      - ./output:/app/output
+      - ./resume:/app/resume:ro
+

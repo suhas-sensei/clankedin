@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Clankedin Gmail Cold DM Helper",
+  "version": "0.1.0",
+  "description": "Shows copyable cold DM drafts in Gmail based on company name and the opened email sender.",
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["clipboardWrite"]
+}

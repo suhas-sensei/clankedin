@@ -1,0 +1,371 @@
+[
+  {
+    "job": {
+      "job_id": "4427354669",
+      "title": "Java Backend Engineer",
+      "company": "Curately AI, Inc",
+      "location": "India · 7 hours ago · Over 100 applicants\nPromoted by hirer · Company review time is typically 1 week",
+      "description": "About the job\nPosition Description:\nWe are looking for a strong Senior Java Backend Engineer to join our engineering team and help build scalable, reliable, high-quality backend systems for our platform. This role is for someone with deep expertise in Java and Spring Boot, strong system design capability, and excellent engineering fundamentals.\nThe right candidate is not just someone who can write backend code. We want someone who can think through architecture, design clean services and APIs, make sound technical decisions, and build systems that are maintainable, performant, and production-ready. This person should be highly comfortable working in a modern backend environment involving microservices, distributed systems, integrations, data flows, and real-world scale.\nYou will play a key role in designing and building backend services, improving system reliability and performance, reviewing technical designs, and helping raise the engineering bar across the team. This is a strong fit for someone who enjoys solving hard backend problems, building clean systems, and taking ownership of backend-heavy product and platform initiatives.\n\nRoles and Responsibilities:\nDesign, build, and maintain backend services and APIs using Java and Spring Boot\nOwn the design and implementation of scalable, reliable, and maintainable backend systems\nTranslate product and business requirements into sound backend architecture and technical solutions\nDesign clean service boundaries, data flows, integration patterns, and API contracts\nContribute to system design for microservices, distributed systems, and backend workflows\nWrite clean, efficient, well-structured, and production-quality code\nReview code and technical designs with a high bar for quality, maintainability, and performance\nTroubleshoot complex production issues and drive root cause analysis and long-term fixes\nImprove backend performance, reliability, scalability, and observability\nWork closely with product, frontend engineers, DevOps, and leadership to deliver complete solutions\nHelp identify and reduce technical debt while improving engineering standards and backend architecture\nContribute to best practices in testing, monitoring, documentation, and software delivery\nMentor junior and mid-level engineers through strong technical guidance and code review\nParticipate in architectural discussions and help shape backend engineering decisions across the platform\n\nQualifications:\nStrong professional experience in Java backend development\nDeep hands-on experience with Spring Boot\nStrong experience designing and building backend APIs and service-based architectures\nStrong system design skills with the ability to think through scalability, reliability, performance, and maintainability\nExperience building and working with microservices and distributed systems\nStrong understanding of software design principles, object-oriented design, and clean code practices\nExperience with relational databases, data modeling, and query optimization\nStrong debugging and problem-solving ability in production environments\nExperience with concurrency, transactions, integrations, and backend performance optimization\nAbility to independently own backend-heavy technical initiatives from design through deployment\nStrong communication skills and ability to explain technical decisions clearly\nAbility to thrive in a fast-moving product environment with high ownership and accountability\n\nPreferred Qualifications\nExperience with event-driven architecture, Kafka, RabbitMQ, or similar messaging systems\nExperience with AWS, Kubernetes, Docker, CI/CD, and cloud-native backend systems\nExperience with observability and monitoring tools for production systems\nFamiliarity with security, authentication, authorization, and API protection patterns\nExperience in B2B SaaS or high-growth product engineering environments\nExperience mentoring engineers and contributing to technical leadership within a team\n\nWhat Success Looks Like in This Role\nYou design backend systems that are clean, scalable, and easy to maintain\nYou can independently own complex backend features and services end to end\nYou improve system quality, performance, and reliability over time\nYou raise the engineering bar through strong technical judgment, clean implementation, and high-quality code reviews\nYou are someone the team trusts for backend architecture, problem-solving, and execution.",
+      "url": "https://www.linkedin.com/jobs/search/?currentJobId=4427354669&f_AL=true&keywords=Software%20Engineer%20-%20Backend&location=Kolkata&sortBy=DD",
+      "source_url": "https://www.linkedin.com/jobs/view/4427354669/?eBP=NON_CHARGEABLE_CHANNEL&refId=EuVn0ZxgpZme4ZaMYz2tsQ%3D%3D&trackingId=aMpaX7Z55r8MZ0xMikP74w%3D%3D&trk=flagship3_search_srp_jobs",
+      "search_role": "Software Engineer - Backend",
+      "search_location": "Kolkata",
+      "easy_apply": true,
+      "captured_at": "2026-06-17T21:27:49Z",
+      "fit": {
+        "score": 140,
+        "verdict": "strong",
+        "reject_hits": [],
+        "downrank_hits": [],
+        "target_role_hits": [
+          "Backend Engineer"
+        ],
+        "secondary_role_hits": [
+          "Product Engineer"
+        ],
+        "high_priority_hits": [
+          "AWS",
+          "Backend Engineer",
+          "Docker",
+          "Kafka"
+        ],
+        "boost_hits": [
+          "AWS",
+          "B2B SaaS",
+          "DevOps",
+          "Docker",
+          "Kafka",
+          "Kubernetes",
+          "high ownership",
+          "microservices",
+          "observability"
+        ],
+        "skill_hits": [
+          "AWS",
+          "Docker",
+          "Go",
+          "Kafka",
+          "Kubernetes",
+          "RDS",
+          "Rust"
+        ],
+        "domain_hits": [
+          "B2B SaaS",
+          "backend engineering",
+          "distributed systems",
+          "microservices"
+        ],
+        "company_type_hits": [],
+        "location_hits": [
+          "India"
+        ]
+      }
+    },
+    "html_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_Curately_AI_Inc_Java_Backend_Engineer.html",
+    "pdf_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_Curately_AI_Inc_Java_Backend_Engineer.pdf",
+    "resume_url": "",
+    "contacts": [
+      {
+        "label": "Founder",
+        "name": "Manish Karani",
+        "role": "Founder and CEO, Curately AI",
+        "url": "https://www.linkedin.com/in/manishkarani"
+      },
+      {
+        "label": "CTO",
+        "name": "Kartik Padmanabhan",
+        "role": "Chief Technology Officer, Curately AI",
+        "url": "https://www.linkedin.com/in/kartikpadmanabhan"
+      },
+      {
+        "label": "Company",
+        "name": "Curately AI, Inc",
+        "role": "Company LinkedIn",
+        "url": "https://www.linkedin.com/company/curatelyai"
+      }
+    ]
+  },
+  {
+    "job": {
+      "job_id": "4428469938",
+      "title": "SDE Intern",
+      "company": "Oviguide",
+      "location": "India · 9 hours ago · Over 100 applicants\nPromoted by hirer · No response insights available yet",
+      "description": "About the job\nSoftware Development Engineer (SDE) Intern\nLocation: Remote (India)\nDuration: 3–6 Months\nStipend: ₹20,000 PER MONTH\nJoining: Immediate\nAbout OviGuide\nEvery year, more than a million students participate in engineering admissions through counseling systems such as JoSAA, CSAB, VITEEE, and state-level counseling processes. Despite the life-changing importance of these decisions, most students rely on scattered information, outdated cutoff lists, random YouTube videos, or WhatsApp groups to make choices that can impact their careers for years.\nAt OviGuide, we're building an AI-powered platform that helps students make smarter admission decisions using historical cutoff data, verified college insights, predictive analytics, and real-time counseling guidance.\nOur mission is simple:\nHelp every student maximize their opportunities and make informed college choices.\nWe're a fast-moving startup where ideas become features quickly and interns contribute directly to products used by thousands of students.\nWhy Join OviGuide?\nThis is not a typical internship where you'll spend months fixing minor bugs or working on isolated tasks.\nAs an SDE Intern, you'll work directly with the founding team and contribute to real product features that impact students during critical counseling periods.\nYou'll gain experience in:\nBuilding production-grade software\nDesigning scalable APIs\nWorking with modern web technologies\nShipping features used by real users\nProduct thinking and startup execution\nAI-powered applications and data-driven systems\nMost importantly, you'll learn how technology products are built from the ground up in a startup environment.\nWhat You'll Work On\nDepending on your strengths and interests, you'll contribute to one or more of the following areas:\nBackend Development\nBuild and maintain scalable REST APIs\nDesign efficient database schemas and queries\nOptimize backend performance and reliability\nDevelop services powering college prediction and counseling workflows\nFull Stack Development\nImplement user-facing features\nCollaborate on dashboard and platform improvements\nImprove application performance and user experience\nWork across frontend and backend systems\nProduct Engineering\nTranslate business requirements into technical solutions\nParticipate in product discussions and feature planning\nBuild tools that directly improve student decision-making\nAI & Data Features\nWork with counseling datasets and cutoff information\nAssist in building prediction systems\nExplore AI-driven recommendation and guidance features\nHelp improve accuracy and usability of data-powered tools\nResponsibilities\nDevelop clean, maintainable, and well-documented code\nBuild new features from idea to deployment\nWrite unit tests and integration tests\nDebug and resolve production issues\nParticipate in code reviews and technical discussions\nCollaborate with designers, developers, and founders\nIdentify opportunities for performance and scalability improvements\nTake ownership of tasks and deliver high-quality solutions\nContinuously learn and adopt best engineering practices\nWhat We're Looking ForRequired Skills\nStrong understanding of Data Structures and Algorithms\nSolid programming skills in at least one language:\nPython\nJava\nJavaScript/TypeScript\nC++\nUnderstanding of Object-Oriented Programming principles\nFamiliarity with databases and SQL\nKnowledge of REST APIs and backend fundamentals\nExperience with Git and GitHub\nStrong problem-solving abilities\nAbility to learn quickly and work independently\nGood To Have\nExperience with React, Next.js, Node.js, FastAPI, Django, Flask, or similar frameworks\nFamiliarity with cloud platforms and deployment workflows\nUnderstanding of system design fundamentals\nKnowledge of AI/ML concepts\nPrevious internship, hackathon, or project experience\nExperience building and deploying personal projects\nWho Should Apply?\nWe're looking for builders.\nStudents who enjoy:\nCreating projects from scratch\nSolving real-world problems\nTaking ownership\nWorking in startup environments\nLearning rapidly\nShipping products that create measurable impact\nWhether you've built personal projects, participated in hackathons, contributed to open source, or simply love coding, we'd love to hear from you.\nCompensation & Perks₹20,000 PER MONTH STIPEND\nIn addition, you'll receive:\nDirect mentorship from founders and senior engineers\nOpportunity to work on a product impacting thousands of students\nHands-on startup experience\nFlexible remote work environment\nStrong learning and growth opportunities\nCertificate and Letter of Recommendation based on performance\nPotential Pre-Placement Offer (PPO) for exceptional performers\nSelection Process\nApplication Review\nTechnical Assessment\nTechnical Interview\nFinal Discussion\nOffer\nIf you're excited about building meaningful products, solving challenging engineering problems, and contributing to a mission that helps students across India, we'd love to work with you.",
+      "url": "https://www.linkedin.com/jobs/search/?currentJobId=4428469938&f_AL=true&f_WT=2&keywords=Backend%20Engineer&sortBy=DD",
+      "source_url": "https://www.linkedin.com/jobs/view/4428469938/?eBP=NON_CHARGEABLE_CHANNEL&refId=aiBk2c1TFGVhL7kFRGWW%2Fg%3D%3D&trackingId=3sLycJ04f70L7nuIpS%2FyFA%3D%3D&trk=flagship3_search_srp_jobs",
+      "search_role": "Backend Engineer",
+      "search_location": "Remote",
+      "easy_apply": true,
+      "captured_at": "2026-06-17T21:23:58Z",
+      "fit": {
+        "score": 93,
+        "verdict": "good",
+        "reject_hits": [],
+        "downrank_hits": [],
+        "target_role_hits": [],
+        "secondary_role_hits": [
+          "Product Engineer"
+        ],
+        "high_priority_hits": [
+          "Django",
+          "FastAPI"
+        ],
+        "boost_hits": [
+          "Django",
+          "FastAPI",
+          "startup"
+        ],
+        "skill_hits": [
+          "Django",
+          "FastAPI",
+          "Flask",
+          "Git",
+          "GitHub",
+          "Go",
+          "Node.js",
+          "Python",
+          "REST APIs",
+          "SQL",
+          "TypeScript"
+        ],
+        "domain_hits": [],
+        "company_type_hits": [],
+        "location_hits": [
+          "India"
+        ]
+      }
+    },
+    "html_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_Oviguide_SDE_Intern.html",
+    "pdf_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_Oviguide_SDE_Intern.pdf",
+    "resume_url": "",
+    "contacts": [
+      {
+        "label": "CTO",
+        "name": "Gunveer Kalsi",
+        "role": "Co-Founder and CTO, Oviguide",
+        "url": "https://in.linkedin.com/in/gunveer-kalsi-17789a334"
+      },
+      {
+        "label": "Engineering lead",
+        "name": "Sriharsha Meduri",
+        "role": "Head of Engineering, Oviguide",
+        "url": "https://in.linkedin.com/in/sriharsha-meduri"
+      },
+      {
+        "label": "Technical advisor",
+        "name": "Kushagra Sharma",
+        "role": "Technical Advisor, Oviguide",
+        "url": "https://in.linkedin.com/in/kushagrasharma21"
+      }
+    ]
+  },
+  {
+    "job": {
+      "job_id": "4425994159",
+      "title": "MLOps Engineer",
+      "company": "Radiansys Inc.",
+      "location": "Bangalore Urban, Karnataka, India · Reposted 1 hour ago · Over 100 applicants\nPromoted by hirer · Actively reviewing applicants",
+      "description": "About the job\nWe are looking for an MLOps Engineer with strong experience in SQL, data pipelines, Azure Data Factory, Databricks, and basic machine learning workflows. The candidate should be comfortable working with data, debugging pipeline issues, and supporting ML-related data processing activities.\n\nCandidates must be based in Hyderabad, Bangalore, or Chennai, as one of the interview rounds will be conducted in person at the office.\n\nKey Skills and Requirements:\nStrong working knowledge of SQL (must-have)\nBasic to intermediate PySpark / Python\nUnderstanding of data pipelines and distributed data processing\nFamiliarity with Azure Data Factory (ADF) and Databricks (mandate)\nBasic understanding of machine learning workflows and model outputs\nAbility to perform data analysis and debugging using data\nExposure to CI/CD processes and Azure DevOps\n\n\nIdeal Candidate Profile:\nCandidates with BE, B.Tech, or MCA qualification only.\nCandidates who can join within 15 days.\nCandidates comfortable with hybrid work mode.\nCandidates from Hyderabad, Bangalore, or Chennai only.",
+      "url": "https://www.linkedin.com/jobs/search/?currentJobId=4425994159&f_AL=true&keywords=Backend%20Engineer&location=India&sortBy=DD",
+      "source_url": "https://www.linkedin.com/jobs/view/4425994159/?eBP=NON_CHARGEABLE_CHANNEL&refId=qSqh%2BfENrzhdLBK4O9Bhhw%3D%3D&trackingId=D85X70%2FRQcUHaFcrkPtzYg%3D%3D&trk=flagship3_search_srp_jobs",
+      "search_role": "Backend Engineer",
+      "search_location": "India",
+      "easy_apply": true,
+      "captured_at": "2026-06-17T21:24:43Z",
+      "fit": {
+        "score": 84,
+        "verdict": "good",
+        "reject_hits": [],
+        "downrank_hits": [],
+        "target_role_hits": [
+          "MLOps Engineer"
+        ],
+        "secondary_role_hits": [],
+        "high_priority_hits": [],
+        "boost_hits": [
+          "DevOps",
+          "MLOps",
+          "data pipelines"
+        ],
+        "skill_hits": [
+          "Data pipelines",
+          "Go",
+          "Machine Learning",
+          "Python",
+          "SQL"
+        ],
+        "domain_hits": [
+          "data pipelines"
+        ],
+        "company_type_hits": [],
+        "location_hits": [
+          "Bangalore",
+          "India"
+        ]
+      }
+    },
+    "html_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_Radiansys_Inc_MLOps_Engineer.html",
+    "pdf_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_Radiansys_Inc_MLOps_Engineer.pdf",
+    "resume_url": "",
+    "contacts": [
+      {
+        "label": "Founder",
+        "name": "Neeraj Sharma",
+        "role": "Founder and CEO, Radiansys Inc.",
+        "url": "https://www.linkedin.com/in/neeraj-sharma-64037916"
+      },
+      {
+        "label": "Recruiter",
+        "name": "Abhishek Jha",
+        "role": "Senior Talent Acquisition, Radiansys Inc.",
+        "url": "https://in.linkedin.com/in/abhishek--jha1"
+      },
+      {
+        "label": "Operations",
+        "name": "Amit Vashist",
+        "role": "Operations Head India, Radiansys Inc.",
+        "url": "https://in.linkedin.com/in/amit-vashist-9ab91086"
+      }
+    ]
+  },
+  {
+    "job": {
+      "job_id": "4427363250",
+      "title": "Computer Vision Engineer (Model Training)",
+      "company": "ACROSSTEK™",
+      "location": "India · 9 hours ago · Over 100 applicants\nPromoted by hirer · Company review time is typically 1 week",
+      "description": "About the job\nRemote (Work From Anywhere)\nExperience: 3+ Years\n\nAbout the Role\nWe are looking for a talented and passionate Computer Vision Engineer with hands-on experience in AI model training and deep learning to join our growing AI team. In this role, you will be responsible for developing, training, fine-tuning, and optimizing computer vision models for real-world applications such as object detection, image classification, segmentation, OCR, video analytics, and visual inspection systems.\nYou will collaborate closely with AI researchers, data scientists, ML engineers, and product teams to build scalable computer vision solutions that deliver measurable business impact.\n\nKey Responsibilities\nDesign, develop, train, and deploy Computer Vision and Deep Learning models for image and video-based applications.\nBuild and optimize AI pipelines for data preprocessing, augmentation, annotation, training, validation, and inference.\nTrain and fine-tune models using frameworks such as PyTorch, TensorFlow, Keras, or OpenCV.\nDevelop solutions for object detection, image classification, semantic segmentation, OCR, facial recognition, tracking, and video analytics.\nEvaluate model performance using appropriate metrics and continuously improve accuracy, precision, recall, and inference speed.\nWork with large-scale image and video datasets and ensure high-quality data preparation and labeling standards.\nImplement transfer learning, model compression, quantization, and optimization techniques for production deployment.\nCollaborate with MLOps and engineering teams to deploy models into production environments.\nResearch and implement the latest advancements in Computer Vision, Deep Learning, and Generative AI.\nConduct model testing, debugging, and performance benchmarking.\nDocument experiments, model architectures, training methodologies, and deployment processes.\nParticipate in technical discussions, code reviews, and architecture planning sessions.\n\nRequired Skills & Qualifications\nBachelor's or Master's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, or a related field.\n3+ years of hands-on experience in Computer Vision and AI Model Training.\nStrong experience with Python and Computer Vision libraries such as OpenCV, Pillow, Scikit-Image, and NumPy.\nProficiency in Deep Learning frameworks including PyTorch, TensorFlow, or Keras.\nExperience training and fine-tuning CNNs, Vision Transformers (ViTs), YOLO, Faster R-CNN, Mask R-CNN, SSD, or similar architectures.\nKnowledge of image processing, feature extraction, object detection, segmentation, tracking, and OCR techniques.\nExperience with data annotation tools and dataset management workflows.\nUnderstanding of model evaluation, hyperparameter tuning, and experiment tracking.\nFamiliarity with cloud platforms such as AWS, Azure, or GCP.\nExperience with Docker, Git, and ML deployment workflows.\nStrong analytical, problem-solving, and debugging skills.\nExcellent communication and collaboration abilities.\n\n\nPreferred Qualifications\nExperience with Multimodal AI, Vision-Language Models (VLMs), or Generative AI applications.\nKnowledge of MLOps tools such as MLflow, Weights & Biases, Kubeflow, or Airflow.\nExperience with edge AI deployment using TensorRT, ONNX, NVIDIA Jetson, or OpenVINO.\nFamiliarity with OCR frameworks such as EasyOCR, PaddleOCR, or Tesseract.\nExperience working with large-scale video analytics systems.\nContributions to open-source AI or Computer Vision projects.",
+      "url": "https://www.linkedin.com/jobs/search/?currentJobId=4427363250&f_AL=true&f_WT=2&keywords=Backend%20Engineer&sortBy=DD",
+      "source_url": "https://www.linkedin.com/jobs/view/4427363250/?eBP=NON_CHARGEABLE_CHANNEL&refId=aiBk2c1TFGVhL7kFRGWW%2Fg%3D%3D&trackingId=OFRxnkHuHcT813OJ1xdDyA%3D%3D&trk=flagship3_search_srp_jobs",
+      "search_role": "Backend Engineer",
+      "search_location": "Remote",
+      "easy_apply": true,
+      "captured_at": "2026-06-17T21:24:02Z",
+      "fit": {
+        "score": 80,
+        "verdict": "good",
+        "reject_hits": [],
+        "downrank_hits": [],
+        "target_role_hits": [],
+        "secondary_role_hits": [],
+        "high_priority_hits": [
+          "AWS",
+          "Docker"
+        ],
+        "boost_hits": [
+          "AWS",
+          "Docker",
+          "ERP",
+          "MLOps"
+        ],
+        "skill_hits": [
+          "AWS",
+          "Docker",
+          "Git",
+          "Go",
+          "Machine Learning",
+          "Python",
+          "RDS"
+        ],
+        "domain_hits": [],
+        "company_type_hits": [],
+        "location_hits": [
+          "India"
+        ]
+      }
+    },
+    "html_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_ACROSSTEK_Computer_Vision_Engineer_Model_Training.html",
+    "pdf_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_ACROSSTEK_Computer_Vision_Engineer_Model_Training.pdf",
+    "resume_url": "",
+    "contacts": [
+      {
+        "label": "TA lead",
+        "name": "Ambar Dua",
+        "role": "Talent Acquisition Lead, ACROSSTEK",
+        "url": "https://in.linkedin.com/in/ambardua1"
+      },
+      {
+        "label": "Recruiter",
+        "name": "Isha Chauhan",
+        "role": "US IT Recruiter, ACROSSTEK",
+        "url": "https://in.linkedin.com/in/ishaachauhan"
+      },
+      {
+        "label": "Company",
+        "name": "ACROSSTEK",
+        "role": "Company LinkedIn",
+        "url": "https://www.linkedin.com/company/acrosstek"
+      }
+    ]
+  },
+  {
+    "job": {
+      "job_id": "4428498502",
+      "title": "Remote Software Engineer – Rust",
+      "company": "Turing",
+      "location": "Gurugram, Haryana, India · 7 hours ago · 10 applicants\nPromoted by hirer · No response insights available yet",
+      "description": "About the job\nAbout the projects:\nWe are building LLM evaluation and training datasets to train LLMs to work on realistic software engineering problems. One of our approaches in this project is to build verifiable SWE tasks based on public repository histories using a synthetic approach with a human-in-the-loop, while expanding dataset coverage to include different types of tasks across programming languages, difficulty levels, etc.\n\nAbout the Role:\nWe are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to this project. This role involves hands-on software engineering work, including development environment automation, issue triaging, and evaluating test coverage and quality\n\nWhy Join Us?\nTuring is one of the world’s fastest-growing AI companies accelerating the advancement and deployment of powerful AI systems. You’ll be at the forefront of evaluating how LLMs interact with real code, influencing the future of AI-assisted software development. This is a unique opportunity to blend practical software engineering with AI research\n\nWhat does day-to-day look like:\nAnalyze and triage GitHub issues across trending open-source libraries.\nSet up and configure code repositories, including Dockerization and environment setup.\nEvaluate unit test coverage and quality.\nModify and run codebases locally to assess LLM performance in bug-fixing scenarios.\nCollaborate with researchers to design and identify repositories and issues that are challenging for LLMs.\nOpportunities to lead a team of junior engineers to collaborate on projects.\n\nRequired Skills:\nMinimum 3+ years of overall experience\nStrong experience with at least one of the following languages: Rust\nProficiency with Git, Docker, and basic software pipeline setup.\nAbility to understand and navigate complex codebases.\nComfortable running, modifying, and testing real-world projects locally.\nExperience contributing to or evaluating open-source projects is a plus.\n\nNice to Have:\nPrevious participation in LLM research or evaluation projects.\nExperience building or testing developer tools or automation agents.\n\nPerks of Freelancing With Turing:\nWork in a fully remote environment.\nOpportunity to work on cutting-edge AI projects with leading LLM companies.\n\nOffer Details:\nCommitments Required: At least 4 hours per day and minimum 20 hours per week with overlap of 4 hours with PST. (We have 3 options of time commitment: 20 hrs/week, 30 hrs/week, or 40 hrs/week)\nEmployment type: Contractor assignment (no medical/paid leave)\nDuration of contract : 3 months; [expected start date is next week]\n\nEvaluation Process (approximately 75 mins) :\nTwo rounds of interviews (60 min technical + 30 min technical & cultural discussion)",
+      "url": "https://www.linkedin.com/jobs/search/?currentJobId=4428498502&f_AL=true&f_WT=2&keywords=Backend%20Engineer&sortBy=DD",
+      "source_url": "https://www.linkedin.com/jobs/view/4428498502/?eBP=NON_CHARGEABLE_CHANNEL&refId=aiBk2c1TFGVhL7kFRGWW%2Fg%3D%3D&trackingId=jfsG6RzFFX1OO5Kwn5APrg%3D%3D&trk=flagship3_search_srp_jobs",
+      "search_role": "Backend Engineer",
+      "search_location": "Remote",
+      "easy_apply": true,
+      "captured_at": "2026-06-17T21:24:09Z",
+      "fit": {
+        "score": 75,
+        "verdict": "good",
+        "reject_hits": [],
+        "downrank_hits": [],
+        "target_role_hits": [],
+        "secondary_role_hits": [],
+        "high_priority_hits": [
+          "Docker"
+        ],
+        "boost_hits": [
+          "Docker",
+          "LLM",
+          "RAG",
+          "developer tools"
+        ],
+        "skill_hits": [
+          "Docker",
+          "Git",
+          "GitHub",
+          "Go",
+          "LLMs",
+          "RAG",
+          "Rust"
+        ],
+        "domain_hits": [],
+        "company_type_hits": [],
+        "location_hits": [
+          "India"
+        ]
+      }
+    },
+    "html_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_Turing_Remote_Software_Engineer_Rust.html",
+    "pdf_path": "/home/sensei/projects/clankedin/output/application_pack_5/resumes/Suhas_Ghosal_Turing_Remote_Software_Engineer_Rust.pdf",
+    "resume_url": "",
+    "contacts": [
+      {
+        "label": "Founder",
+        "name": "Jonathan Siddharth",
+        "role": "Founder and CEO, Turing",
+        "url": "https://www.linkedin.com/in/jonsid"
+      },
+      {
+        "label": "CTO",
+        "name": "Vijay Krishnan",
+        "role": "Founder and CTO, Turing",
+        "url": "https://www.linkedin.com/in/vijay0"
+      },
+      {
+        "label": "People leader",
+        "name": "Taylor Bradley",
+        "role": "SVP People and AI Transformation, Turing",
+        "url": "https://www.linkedin.com/in/taylorbradley2"
+      }
+    ]
+  }
+]

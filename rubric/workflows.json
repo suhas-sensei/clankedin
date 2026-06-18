@@ -1,0 +1,51 @@
+[
+  {
+    "id": "linkedin-easy-apply-search",
+    "name": "LinkedIn Easy Apply Search",
+    "description": "Isolated browser workflow for login reuse, Easy Apply search, extraction, scoring, and review output.",
+    "agent": "clankedin-runner",
+    "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M10 13a5 5 0 0 0 7.07 0l1.41-1.41a5 5 0 0 0-7.07-7.07L10.5 5.4\"/><path d=\"M14 11a5 5 0 0 0-7.07 0l-1.41 1.41a5 5 0 0 0 7.07 7.07l.91-.91\"/></svg>",
+    "agentName": "Clankedin Runner",
+    "agentDescription": "Dockerized Selenium runner that collects and ranks LinkedIn Easy Apply jobs for human review.",
+    "agentPath": "workflows/linkedin-easy-apply-search/agent.md",
+    "workflowPath": "workflows/linkedin-easy-apply-search/workflow.md",
+    "skills": [
+      {
+        "id": "login-session",
+        "name": "Login Session",
+        "description": "Open isolated Chrome and wait for manual LinkedIn login.",
+        "icon": "api",
+        "skillPath": "workflows/linkedin-easy-apply-search/skills/login-session/SKILL.md"
+      },
+      {
+        "id": "search-jobs",
+        "name": "Search Jobs",
+        "description": "Run Easy Apply searches across target roles and preferred locations.",
+        "icon": "extract",
+        "skillPath": "workflows/linkedin-easy-apply-search/skills/search-jobs/SKILL.md"
+      },
+      {
+        "id": "extract-details",
+        "name": "Extract Details",
+        "description": "Read job title, company, location, description, URL, and Easy Apply state.",
+        "icon": "data",
+        "skillPath": "workflows/linkedin-easy-apply-search/skills/extract-details/SKILL.md"
+      },
+      {
+        "id": "score-fit",
+        "name": "Score Fit",
+        "description": "Apply role, keyword, location, rejection, and downrank rules.",
+        "icon": "default",
+        "skillPath": "workflows/linkedin-easy-apply-search/skills/score-fit/SKILL.md"
+      },
+      {
+        "id": "review-output",
+        "name": "Review Output",
+        "description": "Write ranked JSON, JSONL, and CSV for manual review.",
+        "icon": "email",
+        "skillPath": "workflows/linkedin-easy-apply-search/skills/review-output/SKILL.md"
+      }
+    ]
+  }
+]
+

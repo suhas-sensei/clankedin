@@ -1,0 +1,3 @@
+# Ignore all PDFs except resume.pdf
+*.pdf
+!resume.pdf
