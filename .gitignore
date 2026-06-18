@@ -18,3 +18,5 @@ node_modules/
 # Old mentor Reddit scrape artifacts
 clankedin/forhire_month.tsv
 clankedin/freelance_forhire_*.csv
+forhire_month.tsv
+freelance_forhire_*.csv
